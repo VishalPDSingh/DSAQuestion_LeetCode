@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Heap (Priority Queue)
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Recursion
 |  |
 | ------- |
@@ -359,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Backtracking
 |  |
 | ------- |
@@ -424,4 +428,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/0678-valid-parenthesis-string) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VishalPDSingh/DSAQuestion_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
